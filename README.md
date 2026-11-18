@@ -30,8 +30,8 @@ Includes **Black** and **White** versions.
 #### Quick Install (via script)
 
 ```bash
-git clone https://github.com/koresent/Dot-Cursors.git
-cd Dot-Cursors
+git clone https://github.com/koresent/dot-cursors.git
+cd dot-cursors
 chmod +x install.sh
 ./install.sh
 ```
